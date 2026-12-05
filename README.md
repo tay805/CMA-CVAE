@@ -127,4 +127,4 @@ On the docking file: candidate scores did not separate from random training mole
 
 ## License
 
-Not yet chosen. Until a `LICENSE` file is added, default copyright applies and reuse terms are undefined — add one before relying on this for anything.
+MIT License
